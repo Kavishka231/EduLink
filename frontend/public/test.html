@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Test Page</title>
+</head>
+<body>
+  <div id="root"></div>
+  <script>
+    // Add a visible indicator that the page is loaded
+    const div = document.createElement('div');
+    div.style.position = 'fixed';
+    div.style.top = '0';
+    div.style.left = '0';
+    div.style.backgroundColor = 'red';
+    div.style.color = 'white';
+    div.style.padding = '10px';
+    div.textContent = 'Page is loaded';
+    document.body.appendChild(div);
+  </script>
+</body>
+</html>
